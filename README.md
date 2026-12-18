@@ -109,3 +109,9 @@ SELECT pg_where_guard_is_enabled();  -- Returns: true/false
 ## License
 
 This project is licensed under the MIT License.
+
+## Resources
+
+- [Blog post](https://isdaniel.github.io/pg-where-guard-rust-postgresql-extension/)
+- [Blog homepage](https://isdaniel.github.io/)
+- [Repository](https://github.com/isdaniel/pg_where_guard)
